@@ -1,0 +1,7 @@
+CustomerID,FirstName,LastName,Email,RegistrationDate,OrderID,CustomerID,OrderDate,TotalAmount
+1,Rahul,Patel,rahul.patel@gmail.com,2022-03-15,101,1,2023-01-15,1200.00
+2,Priya,Shah,priya.shah@gmail.com,2021-11-02,102,2,2023-02-20,750.00
+1,Rahul,Patel,rahul.patel@gmail.com,2022-03-15,103,1,2023-03-10,450.00
+3,Amit,Desai,amit.desai@gmail.com,2023-01-10,104,3,2023-04-05,1500.00
+4,Neha,Mehta,neha.mehta@gmail.com,2022-07-20,105,4,2023-05-12,600.00
+2,Priya,Shah,priya.shah@gmail.com,2021-11-02,106,2,2023-06-18,2000.00
