@@ -1,0 +1,7 @@
+OrderID,TotalAmount,Discount
+101,1200.00,"10% Discount"
+102,750.00,"5% Discount"
+103,450.00,"No Discount"
+104,1500.00,"10% Discount"
+105,600.00,"5% Discount"
+106,2000.00,"10% Discount"
